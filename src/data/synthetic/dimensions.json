@@ -1,0 +1,51 @@
+[
+  {
+    "segment": "region",
+    "segment_value": "APAC",
+    "parent": null,
+    "icon": "🌏",
+    "color_hex": "#6D28D9"
+  },
+  {
+    "segment": "region",
+    "segment_value": "EMEA",
+    "parent": null,
+    "icon": "🌍",
+    "color_hex": "#059669"
+  },
+  {
+    "segment": "region",
+    "segment_value": "Americas",
+    "parent": null,
+    "icon": "🌎",
+    "color_hex": "#D97706"
+  },
+  {
+    "segment": "product",
+    "segment_value": "Mobile App",
+    "parent": null,
+    "icon": "📱",
+    "color_hex": "#0EA5E9"
+  },
+  {
+    "segment": "product",
+    "segment_value": "Web App",
+    "parent": null,
+    "icon": "🖥️",
+    "color_hex": "#F43F5E"
+  },
+  {
+    "segment": "channel",
+    "segment_value": "Email",
+    "parent": null,
+    "icon": "📧",
+    "color_hex": "#8B5CF6"
+  },
+  {
+    "segment": "channel",
+    "segment_value": "Organic",
+    "parent": null,
+    "icon": "🌱",
+    "color_hex": "#10B981"
+  }
+]

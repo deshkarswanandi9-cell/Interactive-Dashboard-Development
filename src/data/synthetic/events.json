@@ -1,0 +1,66 @@
+[
+  {
+    "event_id": "EVT001",
+    "date": "2024-02-14",
+    "label": "Valentine Campaign",
+    "description": "Email and social campaign for Valentine's Day promotions.",
+    "impact": "positive",
+    "affects": "revenue,conversion_rate"
+  },
+  {
+    "event_id": "EVT002",
+    "date": "2024-03-21",
+    "label": "Platform Outage",
+    "description": "3-hour outage affecting web app and API endpoints.",
+    "impact": "negative",
+    "affects": "dau,revenue"
+  },
+  {
+    "event_id": "EVT003",
+    "date": "2024-05-01",
+    "label": "Mobile App v3 Launch",
+    "description": "Major app redesign with new onboarding flow.",
+    "impact": "positive",
+    "affects": "dau,conversion_rate,nps"
+  },
+  {
+    "event_id": "EVT004",
+    "date": "2024-06-29",
+    "label": "Revenue Drop Investigation",
+    "description": "Anomaly detected: Americas revenue fell 65%. Root cause: billing bug.",
+    "impact": "negative",
+    "affects": "revenue"
+  },
+  {
+    "event_id": "EVT005",
+    "date": "2024-08-15",
+    "label": "Q3 Sales Push",
+    "description": "Sales team incentive program launched across all regions.",
+    "impact": "positive",
+    "affects": "revenue,conversion_rate"
+  },
+  {
+    "event_id": "EVT006",
+    "date": "2024-10-01",
+    "label": "Pricing Update",
+    "description": "10% price increase across all paid tiers.",
+    "impact": "positive",
+    "affects": "revenue,churn_rate"
+  },
+  {
+    "event_id": "EVT007",
+    "date": "2024-11-29",
+    "label": "Black Friday Campaign",
+    "description": "Annual Black Friday promotional period — 40% discount on annual plans.",
+    "impact": "positive",
+    "affects": "revenue,dau,conversion_rate"
+  },
+  {
+    "event_id": "EVT008",
+    "date": "2025-01-15",
+    "label": "DAU Spike Investigation",
+    "description": "Unusual 2.8x DAU spike on Mobile App. Traced to viral social media post.",
+    "impact": "positive",
+    "affects": "dau,nps"
+  }
+]

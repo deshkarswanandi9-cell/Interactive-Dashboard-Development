@@ -1,0 +1,122 @@
+[
+  {
+    "metric_name": "revenue",
+    "period": "daily",
+    "target_value": 45000,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "revenue",
+    "period": "monthly",
+    "target_value": 1350000,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "revenue",
+    "period": "quarterly",
+    "target_value": 4050000,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "dau",
+    "period": "daily",
+    "target_value": 12000,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "dau",
+    "period": "monthly",
+    "target_value": 360000,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "dau",
+    "period": "quarterly",
+    "target_value": 1080000,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "conversion_rate",
+    "period": "daily",
+    "target_value": 3.2,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "conversion_rate",
+    "period": "monthly",
+    "target_value": 96,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "conversion_rate",
+    "period": "quarterly",
+    "target_value": 288,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "churn_rate",
+    "period": "daily",
+    "target_value": 2.1,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "churn_rate",
+    "period": "monthly",
+    "target_value": 63,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "churn_rate",
+    "period": "quarterly",
+    "target_value": 189,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "nps",
+    "period": "daily",
+    "target_value": 42,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "nps",
+    "period": "monthly",
+    "target_value": 1260,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  },
+  {
+    "metric_name": "nps",
+    "period": "quarterly",
+    "target_value": 3780,
+    "warning_pct": 10,
+    "critical_pct": 20,
+    "owner": "Finance"
+  }
+]
